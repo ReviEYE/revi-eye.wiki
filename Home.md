@@ -19,5 +19,10 @@
 * [크롬 익스텐션 구현 과정](https://github.com/MJTBLAB/DetectMJ/wiki/%ED%81%AC%EB%A1%AC-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)
 
 # 🤔 기획 회의록
+* [03/14 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9014-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [03/19 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [03/24 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9024-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [04/09 회의록)(https://github.com/MJTBLAB/DetectMJ/wiki/04%E2%80%9009-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [04/18 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/04%E2%80%9018-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [05/16 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/05%E2%80%9016-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-# 🙇🏻 멘토링 일지
