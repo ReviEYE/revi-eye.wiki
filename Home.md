@@ -22,7 +22,7 @@
 * [03/14 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9014-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [03/19 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [03/24 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/03%E2%80%9024-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [04/09 회의록)(https://github.com/MJTBLAB/DetectMJ/wiki/04%E2%80%9009-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* [04/09 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/04%E2%80%9009-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [04/18 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/04%E2%80%9018-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [05/16 회의록](https://github.com/MJTBLAB/DetectMJ/wiki/05%E2%80%9016-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
