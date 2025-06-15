@@ -5,8 +5,6 @@
 | [doturak](https://github.com/doturak) | [minhyukroh2](https://github.com/minhyukroh2) | [hogumachu](https://github.com/4dong) | [JeongSH1](https://github.com/JeongSH1) |
 
 
-# 🔨 프로젝트 소개
-
 # 🫠 트러블 슈팅
 
 # 🤔 기획 회의록
