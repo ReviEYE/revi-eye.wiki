@@ -8,6 +8,7 @@
 # 🫠 문서화
 
 ### 모델 구현
+* [모델 파이프라인](https://github.com/ReviEYE/revi-eye/wiki/%EB%AA%A8%EB%8D%B8-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8)
 
 ### 크롬 익스텐션 구현
 * [AI 서비스를 사용자와 연결 ‐ 크롬 익스텐션 선택](https://github.com/MJTBLAB/DetectMJ/wiki/AI-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%99%80-%EC%97%B0%EA%B2%B0-%E2%80%90-%ED%81%AC%EB%A1%AC-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98-%EC%84%A0%ED%83%9D)
